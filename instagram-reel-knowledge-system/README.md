@@ -1,86 +1,127 @@
-# 🧠 Reel Knowledge Base (ReelMind)
+# 🧠 ReelMind: Instagram Reel Knowledge System
 
-> **Turn your Instagram Reels into a searchable second brain.**  
-> *Now with a beautiful, animated Web Dashboard.*
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Node](https://img.shields.io/badge/node-v18%2B-green.svg)
+![Status](https://img.shields.io/badge/status-stable-brightgreen.svg)
 
-![ReelMind UI](https://via.placeholder.com/800x400?text=ReelMind+Dashboard)
+> **Turn your mindless scrolling into a powerful Knowledge Base.**  
+> Save Instagram Reels, extract their wisdom using AI, and chat with your saved content like it's a second brain.
+
+---
 
 ## 🚀 Features
 
-*   **📱 Save Reels**: Paste a link or share directly from Instagram to the Telegram Bot.
-*   **🧠 AI Analysis**: Automatically extracts summaries, tools, and concepts using **Llama 3 (via Groq)**.
-*   **🔍 Semantic Search**: Find content by *concept* (e.g., "AI tools"), not just keywords.
-*   **💬 AI Chat**: Chat with your knowledge base using a ChatGPT-style interface.
-*   **✨ Creative Web App**: A stunning React + Framer Motion dashboard with Glassmorphism design.
-*   **⚙️ Easy Config**: Manage your API keys directly from the Settings page.
+*   **📥 One-Click Save**: Paste an Instagram Reel link, and we handle the rest.
+*   **🤖 AI-Powered Analysis**:
+    *   **Transcription**: Converts audio to text using Whisper.
+    *   **Visual Recognition**: "Sees" the video content (apps, websites, code) using Llama Vision.
+    *   **Entity Extraction**: Automatically identifies tools, tips, and categories.
+*   **🧠 Semantic Search**: Forget keywords. Ask "How do I build an AI agent?" and it finds the relevant reels.
+*   **💬 Chat with your Reels**: A ChatGPT-style interface to query your personal knowledge base.
+*   **⚡ Hot Reload Configuration**: Update API keys on the fly without restarting the server.
+*   **🔒 Privacy First**: Your data lives in *your* Supabase database.
+
+---
 
 ## 🛠️ Tech Stack
 
-*   **Frontend**: React, Vite, Tailwind CSS, Framer Motion.
-*   **Backend**: Node.js, Express.
-*   **AI**: Groq SDK (Llama 3.3 70B).
-*   **Database**: Supabase (PostgreSQL + pgvector).
-*   **Bot**: Telegram Bot API.
+*   **Frontend**: React, Vite, TailwindCSS, Framer Motion (Glassmorphism UI)
+*   **Backend**: Node.js, Express
+*   **AI Engine**: Groq (Llama 3, Whisper)
+*   **Database**: Supabase (PostgreSQL + pgvector)
+*   **Media Processing**: yt-dlp, FFmpeg
 
-## 🏁 Getting Started
+---
+
+## 📦 Installation
 
 ### Prerequisites
-*   Node.js (v18+)
-*   A Supabase Project
-*   A Groq API Key
-*   A Telegram Bot Token
+*   Node.js (v18 or higher)
+*   Git
+*   FFmpeg (installed and in your system PATH)
+*   A Supabase account (Free tier is fine)
+*   A Groq API Key (Free beta available)
 
-### Installation
+### 1. Clone the Repository
+```bash
+git clone https://github.com/johnwikcke/REELMIND-instagram-reel-knowledge-system.git
+cd REELMIND-instagram-reel-knowledge-system
+```
 
-1.  **Clone the repo**
-    ```bash
-    git clone https://github.com/yourusername/reel-knowledge-base.git
-    cd reel-knowledge-base
-    ```
+### 2. Install Dependencies
+```bash
+# Install root dependencies
+npm install
 
-2.  **Install Dependencies**
-    ```bash
-    # Install Backend Deps
-    npm install
+# Install client dependencies
+cd client
+npm install
+cd ..
+```
 
-    # Install Frontend Deps
-    cd client
-    npm install
-    cd ..
-    ```
+### 3. Configure Environment
+The app comes with a built-in **Settings** page. You don't need to manually edit files!
+However, if you prefer, you can create a `.env` file in the root:
+```env
+TELEGRAM_BOT_TOKEN=your_token_here
+GROQ_API_KEY=your_groq_key
+SUPABASE_URL=your_supabase_url
+SUPABASE_KEY=your_supabase_anon_key
+RAPIDAPI_KEY=your_rapidapi_key
+```
 
-3.  **Build the Frontend**
-    ```bash
-    cd client
-    npm run build
-    cd ..
-    ```
+### 4. Setup Database
+Run the SQL script provided in `setup.sql` in your Supabase SQL Editor to create the necessary tables and vector search functions.
 
-4.  **Start the Server**
-    ```bash
-    npm start
-    ```
+### 5. Run the App
+```bash
+npm start
+```
+Visit `http://localhost:3000` in your browser.
 
-5.  **Open the App**
-    *   Go to `http://localhost:3000`
-    *   Navigate to **Settings** and enter your API Keys.
-    *   Start saving reels!
+---
 
-## 📖 Usage
+## 🎮 Usage
 
-### 1. Saving a Reel
-*   **Web**: Go to the Dashboard, paste the link, and click "Save Reel".
-*   **Telegram**: Just send the link to your bot.
+1.  **Configure**: Go to the **Settings** page and enter your API keys.
+2.  **Save**: Paste an Instagram Reel URL on the **Home** page. Watch the progress bars as AI analyzes it.
+3.  **Chat**: Go to the **Chat** page and ask questions like:
+    *   *"What AI tools did I save last week?"*
+    *   *"Show me reels about financial advice."*
+    *   *"Summarize the video about React hooks."*
 
-### 2. Chatting
-*   Go to the **Chat** page.
-*   Ask questions like: *"What AI tools did I save?"* or *"Show me recipes for dinner."*
-
-### 3. Search
-*   The system uses **Semantic Search**, so you don't need to match words exactly. It understands your intent!
+---
 
 ## 🤝 Contributing
-Pull requests are welcome! This project is open source.
 
-## 📄 License
-MIT
+Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md) for details.
+
+1.  Fork the project
+2.  Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3.  Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4.  Push to the branch (`git push origin feature/AmazingFeature`)
+5.  Open a Pull Request
+
+---
+
+## 📜 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+
+## ☕ Support
+
+If this project saved you time (or brain cells), consider buying me a beer! 🍺
+
+<a href="https://buymeacoffee.com/kuldipsinht" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Beer" style="height: 60px !important;width: 217px !important;" >
+</a>
+
+---
+
+## 📞 Contact
+
+**Developer**: Nonpopular  
+**Email**: spectorharvy42@gmail.com  
+**Project Link**: [https://github.com/johnwikcke/REELMIND-instagram-reel-knowledge-system](https://github.com/johnwikcke/REELMIND-instagram-reel-knowledge-system)
