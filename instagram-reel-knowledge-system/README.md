@@ -92,6 +92,19 @@ Visit `http://localhost:3000` in your browser.
 
 ---
 
+## 🔮 Future Roadmap
+
+We are constantly evolving! Here is what's coming next:
+
+*   **📱 Native Mobile App**: A dedicated iOS/Android app is in the works.
+    *   **Direct Share**: Share reels directly from the Instagram app to ReelMind via the "Share Sheet".
+    *   **Offline Mode**: Access your knowledge base without internet.
+    *   **Push Notifications**: Get alerts when your reel is processed.
+*   **🧠 Deeper AI Analysis**: Identifying speakers, sentiment analysis, and more.
+*   **🌐 Browser Extension**: Save reels directly from Chrome/Edge on desktop.
+
+---
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md) for details.

@@ -8,6 +8,29 @@
     "setup": "node scripts/setup.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "cors": "^2.8.5"
-}
+  "keywords": [
+    "instagram",
+    "ai",
+    "telegram-bot",
+    "knowledge-base"
+  ],
+  "author": "Nonpopular",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnwikcke/REELMIND-instagram-reel-knowledge-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/johnwikcke/REELMIND-instagram-reel-knowledge-system/issues"
+  },
+  "homepage": "https://github.com/johnwikcke/REELMIND-instagram-reel-knowledge-system#readme",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "node-telegram-bot-api": "^0.65.1",
+    "groq-sdk": "^0.3.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "axios": "^1.6.2",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
 }
