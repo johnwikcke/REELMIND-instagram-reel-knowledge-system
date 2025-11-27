@@ -42,16 +42,16 @@ export default function Layout({ children }) {
 
                 <div className="mt-auto pt-6 border-t border-white/10 space-y-4">
                     <a
-                        href="https://buymeacoffee.com/yourusername"
+                        href="https://buymeacoffee.com/kuldipsinht"
                         target="_blank"
                         className="flex items-center gap-3 px-4 py-3 rounded-xl bg-yellow-500/10 text-yellow-500 hover:bg-yellow-500/20 transition-all border border-yellow-500/20"
                     >
-                        <span className="text-xl">☕</span>
-                        <span className="font-medium">Buy me a coffee</span>
+                        <span className="text-xl">🍺</span>
+                        <span className="font-medium">Buy me a beer</span>
                     </a>
 
                     <a
-                        href="https://github.com"
+                        href="https://github.com/johnwikcke/REELMIND-instagram-reel-knowledge-system"
                         target="_blank"
                         className="flex items-center gap-3 text-sm text-gray-500 hover:text-white transition-colors px-4"
                     >
